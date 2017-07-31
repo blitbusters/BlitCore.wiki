@@ -22,3 +22,23 @@ For example, with **16** `pixelsPerUnit` and **250** as `targetHeight` you will 
 | 1920x1080   |   480 |    270 |    4 |
 | 1280x800    |   400 |    267 |    3 |
 | 1440x900    |   360 |    225 |    4 |
+
+## Information properties
+
+#### Screen
+
+    public ScreenSetup screen
+
+After the camera has setup it's current resolution you can access information regarding it from the `screen` property. Please note that the values are calculated and are not meant to be edited.
+
+    ScreenSetup {
+      public int width                 // The canvas width in pixels
+      public int height                // The canvas height in pixels
+      public int zoom                  // The current zoom level
+      public float unitWidth           // The screen width in unity units
+      public float unitHeight          // The screen height in unity units
+      public float cameraWidth         // The orthographic camera width without zoom
+      public float cameraHeight        // The orthographic camera height without zoom
+      public float zoomedCameraWidth   // The orthographic camera width with zoom
+      public float zoomedCameraHeight  // The orthographic camera height with zoom
+    }
