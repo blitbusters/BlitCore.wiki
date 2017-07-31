@@ -18,6 +18,8 @@ This determines what aspect style the game has. `TopDown` should be used for cla
 
     public MovementStyle movementStyle (FourWay, SixWay)
 
+Sets if character movement animations is based on **four** directions (up, down, left, right) or **six** directions (up, down, left, right, top-left, top-right)
+
 #### Search Style
 
     public SearchStyle searchStyle (Destroy, Search)
