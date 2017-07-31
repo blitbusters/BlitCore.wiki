@@ -13,7 +13,7 @@
   * MovableObject
   * MovingAnimatorObject
   * MovingObject
-  * SpriteRandomizer
+  * [[SpriteRandomizer]]
 
 * **Core scripts**
   * GameExtensions
