@@ -10,7 +10,7 @@
   * [[GameCamera]]
   * ItemObject
   * MaterialRandomizer
-  * MovableObject
+  * [[MovableObject]]
   * MovingAnimatorObject
   * MovingObject
   * [[SpriteRandomizer]]
