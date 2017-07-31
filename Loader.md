@@ -1,4 +1,4 @@
-Static class for loading binary files from disc.
+Static class for loading binary data from disc.
 
 ## Methods
 
