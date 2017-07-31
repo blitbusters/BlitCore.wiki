@@ -1,5 +1,5 @@
 * **Singletons**
-  * BlitEngine
+  * [[BlitEngine]]
 
 * **GameObject scripts**
   * ContainerObject
