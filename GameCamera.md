@@ -1,5 +1,10 @@
 The `GameCamera` script should be attached to the **main camera** of your scene and handles setting up the right orthographic size and position. It also makes sure when moving the camera that it is placed on positions that makes sure sprites are rendered correctly.
 
+## Definition
+
+    [RequireComponent(typeof(Camera))]
+    public class GameCamera : MonoBehaviour 
+
 ## Properties
 
 #### Pixels Per Unit
