@@ -6,7 +6,7 @@
   * DestructibleObject
   * DeviceSwitchObject
   * EnemyAnimatorObject
-  * FadingObject
+  * [[FadingObject]]
   * [[GameCamera]]
   * ItemObject
   * MaterialRandomizer
