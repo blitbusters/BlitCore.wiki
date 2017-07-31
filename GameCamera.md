@@ -10,3 +10,6 @@ The number of pixels that a unit should contain. If your game tiles are built up
 
 ### Target Height
 
+    public int targetHeight
+
+This is the target height in pixels that you want your canvas to be. The `BlitEngine` will the calculate the **closest** target height that can be set without causing sub-pixel scaling.
