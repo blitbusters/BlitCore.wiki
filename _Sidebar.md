@@ -18,7 +18,7 @@
 * **Core scripts**
   * GameExtensions
   * Inventory
-  * Loader
+  * [[Loader]]
   * Singleton
   * Utils
 
