@@ -1,5 +1,10 @@
 Simple script for a GameObject with a `SpriteRenderer` that needs to fade in/out. The script uses co-routines to change that gamma value of the **color** of the `SpriteRenderer`.
 
+## Definition
+
+    [RequireComponent(typeof(SpriteRenderer))]
+    public class FadingObject : MonoBehaviour
+
 ## Methods
 
 #### FadeIn
