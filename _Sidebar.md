@@ -8,7 +8,7 @@
   * EnemyAnimatorObject
   * [[FadingObject]]
   * [[GameCamera]]
-  * ItemObject
+  * [[ItemObject]]
   * MaterialRandomizer
   * [[MovableObject]]
   * MovingAnimatorObject
