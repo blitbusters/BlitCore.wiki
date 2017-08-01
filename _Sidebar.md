@@ -2,7 +2,7 @@
   * [[BlitEngine]]
 
 * **GameObject scripts**
-  * ContainerObject
+  * [[ContainerObject]]
   * [[DestructibleObject]]
   * DeviceSwitchObject
   * EnemyAnimatorObject
