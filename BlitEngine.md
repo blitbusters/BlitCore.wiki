@@ -1,5 +1,9 @@
 This is the main singleton holding the global state of the game setup. Each scene should have a single GameObject with the `BlitEngine` script attached to it. 
 
+## Definition
+
+    public sealed class BlitEngine : Singleton<BlitEngine>
+
 ## Properties
 
 #### Pixels Per Unit
