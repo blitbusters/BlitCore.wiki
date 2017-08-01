@@ -4,7 +4,7 @@
 * **GameObject scripts**
   * [[ContainerObject]]
   * [[DestructibleObject]]
-  * DeviceSwitchObject
+  * [[DeviceSwitchObject]]
   * EnemyAnimatorObject
   * [[FadingObject]]
   * [[GameCamera]]
