@@ -16,12 +16,12 @@ The items currently positioned in the container.
 
 #### Add
 
-    public virtual void Add(IItem item)
+    public virtual void Add (IItem item)
 
 Adds a new item to the container.
 
 #### Remove
 
-    public virtual void Remove(IItem item)
+    public virtual void Remove (IItem item)
 
 Removes the given item from the container.
