@@ -16,7 +16,7 @@
   * [[SpriteRandomizer]]
 
 * **Core scripts**
-  * GameExtensions
+  * [[GameExtensions]]
   * Inventory
   * [[Loader]]
   * Singleton
