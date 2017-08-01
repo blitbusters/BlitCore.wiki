@@ -9,7 +9,7 @@
   * [[FadingObject]]
   * [[GameCamera]]
   * [[ItemObject]]
-  * MaterialRandomizer
+  * [[MaterialRandomizer]]
   * [[MovableObject]]
   * MovingAnimatorObject
   * [[MovingObject]]
