@@ -24,7 +24,7 @@
 
 * **Interfaces**
   * [[IDestructible]]
-  * IDevice
+  * [[IDevice]]
   * IInput
   * [[IItem]]
   * IStartup
