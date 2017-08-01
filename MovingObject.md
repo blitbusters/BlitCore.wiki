@@ -23,12 +23,12 @@ If the objects movement is controller by an external script, like a navigation o
 
 #### FixedUpdate
 
-    protected virtual FixedUpdate ()
+    protected virtual FixedUpdate()
 
 Takes the current value from the `protected` movement member and applies it to the objects `RigidBody2D`. This method can be overridden to change the default movement behavior.
 
 #### TriggerAnimation
 
-    protected virtual TriggerAnimation (Direction dir)
+    protected virtual TriggerAnimation(Direction dir)
 
 Triggers the animation for the given direction. As the `MovingObject` is a non animated object per default the base implementation is empty. For a script with build in animation triggering, please refer to [[MovingAnimatorObject]].
