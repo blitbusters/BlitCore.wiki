@@ -31,4 +31,4 @@ Takes the current value from the `protected` movement member and applies it to t
 
     protected virtual TriggerAnimation (Direction dir)
 
-Triggers the animation for the given direction. As the `MovingObject` is a non animated object per default the base implementation is empty. For a script with build in animation triggering, please refer to [[MovingAnimatorObject]]
+Triggers the animation for the given direction. As the `MovingObject` is a non animated object per default the base implementation is empty. For a script with build in animation triggering, please refer to [[MovingAnimatorObject]].
