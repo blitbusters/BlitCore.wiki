@@ -3,7 +3,7 @@
 
 * **GameObject scripts**
   * ContainerObject
-  * DestructibleObject
+  * [[DestructibleObject]]
   * DeviceSwitchObject
   * EnemyAnimatorObject
   * [[FadingObject]]
