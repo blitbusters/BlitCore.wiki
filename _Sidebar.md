@@ -23,7 +23,7 @@
   * Utils
 
 * **Interfaces**
-  * IDestructible
+  * [[IDestructible]]
   * IDevice
   * IInput
   * [[IItem]]
