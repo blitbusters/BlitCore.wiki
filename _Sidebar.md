@@ -12,7 +12,7 @@
   * MaterialRandomizer
   * [[MovableObject]]
   * MovingAnimatorObject
-  * MovingObject
+  * [[MovingObject]]
   * [[SpriteRandomizer]]
 
 * **Core scripts**
