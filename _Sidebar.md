@@ -19,7 +19,7 @@
   * [[GameExtensions]]
   * Inventory
   * [[Loader]]
-  * Singleton
+  * [[Singleton]]
   * Utils
 
 * **Interfaces**
