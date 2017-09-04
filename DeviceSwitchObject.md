@@ -10,4 +10,4 @@ Script for objects that should be used as switches to operate other devices. For
 
     public Transform[] devices
 
-The devices that should be operated by the switch.
+The devices that should be operated by the switch. Please not that the selected objects need to have a behavior that implements the `IDevice` interface for them to be operated.
