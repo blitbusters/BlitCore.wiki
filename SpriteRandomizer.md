@@ -8,6 +8,10 @@ The `SpriteRandomizer` is a script that lets you add an array of sprites to your
 
 ## Properties
 
+#### Threshold
+
+The threshold for when one of the sprite variations should be used.
+
 #### Sprites
 
 The sprites available to randomize from. 
