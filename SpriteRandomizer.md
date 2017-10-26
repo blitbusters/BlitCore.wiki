@@ -10,8 +10,19 @@ The `SpriteRandomizer` is a script that lets you add an array of sprites to your
 
 #### Threshold
 
+    [Range(0, 1)]
+    public float threshold
+
 The threshold for when one of the sprite variations should be used.
 
+#### noDefault
+
+    public bool noDefault
+
+If the object should be destroyed if the threshold is not met. This can be used if there shouldn't be a default representation of the object.
+
 #### Sprites
+
+    public Sprite[] sprites
 
 The sprites available to randomize from. 
